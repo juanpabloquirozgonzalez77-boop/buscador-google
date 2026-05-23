@@ -1,0 +1,12 @@
+.pl-tabs {
+    padding-left: calc(25vw - 320.75px);
+    margin-top: 20px;
+}
+
+.pl-tabs #tabs{
+    display: flex;
+}
+
+.pl-tabs #tabs a {
+    margin-left: 10px;
+}

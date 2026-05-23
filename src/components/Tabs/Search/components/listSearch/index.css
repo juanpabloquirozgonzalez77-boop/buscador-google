@@ -1,0 +1,18 @@
+a {
+    text-decoration: none   ;
+}
+
+.result_title {
+    color: #190dab;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.result_title:hover {
+    text-decoration: underline;
+}
+
+.result_description {
+    margin-top: 10px;
+    color: #344054;
+}

@@ -1,0 +1,76 @@
+.search-container {
+    margin-top: 50px;
+}
+
+.search-container>.search-row {
+    width: 660px;
+    height: 58px;
+    border: 1px solid #d0d5dd;   
+    border-radius: 9999px;
+    padding-left: 15px; 
+    padding-right: 16px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;   
+    box-shadow: 2px 2px 5px 1px rgba(64,60,67,.09);
+    align-self: stretch;
+}
+
+.search-container>.search-row>.input-container {
+    align-items: center;
+    display: flex;
+    flex: 1 1 0;
+    gap: 8px;
+    justify-content: flex-start;
+}
+
+.search-container>.search-row>.input-container>input {
+    background: #fff;
+    border: none;
+    flex: 1;
+    font-size: 16px;
+    font-weight: 400;
+    height: auto;
+    line-height: 24px;
+    outline: none;
+    padding-left: 7px;
+}
+
+.search-container>.search-row>.icons-container {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.search-container>.search-row>.icons-container>.input-icon-clear {
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 24px;
+    cursor: pointer;
+}
+
+.search-container>.search-row>.icons-container>.vertical-divider {
+    background-color: #d0d5dd;
+    height: 19.136px;
+    width: 1.136px;
+}
+
+.search-container>.search-row>.icons-container>.input-icon {
+    align-items: center;
+    display: flex;
+    height: 24px;
+    justify-content: center;
+    position:relative;
+    width: 24px;
+    background: none;
+    border: none;
+}
+
+.search-container>.search-row>.icons-container>.input-icon>.light {
+    width: 20px;
+    height: 20px;
+
+}
